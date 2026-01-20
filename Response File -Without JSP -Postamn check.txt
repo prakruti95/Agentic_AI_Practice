@@ -1,0 +1,8 @@
+final result :
+http://localhost:8080/api/agent/run
+POST
+Content-Type-application/json
+body-raw
+{
+  "goal": "give me a diet plan for 3 days"
+}
